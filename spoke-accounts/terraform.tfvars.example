@@ -1,0 +1,11 @@
+aws_region                = "us-east-2"
+network_account_id        = "813180854139"
+prod_account_id           = "028857427225"
+dev_account_id            = "084027048933"
+assume_role_name          = "OrganizationAccountAccessRole"
+identifier                = "tgw-fca-demo"
+prod_vpc_cidr             = "10.1.0.0/16"
+dev_vpc_cidr              = "10.2.0.0/16"
+availability_zones        = ["us-east-2a", "us-east-2b"]
+spoke_route_table_id      = ""  # From network-account terraform output
+inspection_route_table_id = ""  # From network-account terraform output

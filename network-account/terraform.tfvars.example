@@ -1,0 +1,8 @@
+aws_region          = "us-east-2"
+network_account_id  = "813180854139"
+prod_account_id     = "028857427225"
+dev_account_id      = "084027048933"
+assume_role_name    = "OrganizationAccountAccessRole"
+identifier          = "tgw-fca-demo"
+inspection_vpc_cidr = "100.64.0.0/24"
+availability_zones  = ["us-east-2a", "us-east-2b"]
